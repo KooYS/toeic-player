@@ -6,9 +6,9 @@
 
 Made for exactly one user: me.
 
-<img src="docs/demo.gif" width="860" alt="A small word player floats over a code editor, reads words in order, fades out with a shortcut, then switches to a quiz">
+<img src="docs/demo.gif" width="860" alt="A small word player pops up from the menu bar, stays on top while the window behind it changes, fades out with a shortcut, then runs a quiz">
 
-<sub>The real app, floating over a mock editor window.</sub>
+<sub>The real app, on a mock desktop.</sub>
 
 </div>
 
