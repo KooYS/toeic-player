@@ -1,0 +1,15 @@
+{
+  "name": "toeic-widget",
+  "private": true,
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-packager . TOEIC --platform=darwin --arch=universal --out=out --overwrite --ignore=^/out && codesign --force --deep -s - out/TOEIC-darwin-universal/TOEIC.app",
+    "dmg": "npm run build && rm -rf out/dmg out/TOEIC.dmg && mkdir out/dmg && cp -R out/TOEIC-darwin-universal/TOEIC.app out/dmg/ && ln -s /Applications out/dmg/Applications && hdiutil create -volname TOEIC -srcfolder out/dmg -format UDZO -ov out/TOEIC.dmg"
+  },
+  "devDependencies": {
+    "@electron/packager": "^19.0.0",
+    "electron": "^45.6.2"
+  }
+}
