@@ -12,6 +12,9 @@ Made for exactly one user: me.
 
 </div>
 
+> [!NOTE]
+> The words and audio I study with belong to a book, so I can't publish them. This repo comes with 20 sample words instead. The app itself is complete.
+
 ## Two ways to study
 
 | On the web | In the menu bar (macOS) |
@@ -47,8 +50,6 @@ python3 serve.py               # http://localhost:8765
 ```bash
 cd widget && npm install && npm start   # opens the local server in the widget
 ```
-
-The words and audio I study with belong to a book, so they are not here. The repo comes with 20 sample words instead.
 
 <details>
 <summary><b>Use your own words</b></summary>
